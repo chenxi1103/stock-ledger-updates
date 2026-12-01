@@ -1,0 +1,20 @@
+; 2026-12-01: price fetch failed for all tickers.
+; Yahoo Finance query1/query2 endpoints returned persistent "Edge: Too Many Requests" (HTTP 429)
+; across ~45 minutes of retries with backoff; no other free no-key data source was reachable
+; from this environment's network policy (stooq.com's quote API has been retired/returns 404;
+; all other candidate hosts were blocked by the egress proxy).
+; AAPL: no public price data available (source rate-limited)
+; AMZN: no public price data available (source rate-limited)
+; CRCL: no public price data available (source rate-limited)
+; DIS: no public price data available (source rate-limited)
+; GDX: no public price data available (source rate-limited)
+; IBIT: no public price data available (source rate-limited)
+; META: no public price data available (source rate-limited)
+; MSFT: no public price data available (source rate-limited)
+; QDTE: no public price data available (source rate-limited)
+; QQQ: no public price data available (source rate-limited)
+; QQQM: no public price data available (source rate-limited)
+; SCHG: no public price data available (source rate-limited)
+; SMH: no public price data available (source rate-limited)
+; SPCX: no public price data available (source rate-limited)
+; SPY: no public price data available (source rate-limited)

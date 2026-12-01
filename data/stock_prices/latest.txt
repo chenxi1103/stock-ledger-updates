@@ -1,15 +1,20 @@
-2026-11-30 price AAPL 358.54 USD
-2026-11-30 price AMZN 254.12 USD
-2026-11-30 price CRCL 49.29 USD
-2026-11-30 price DIS 127.24 USD
-2026-11-30 price GDX 79.18 USD
-2026-11-30 price IBIT 33.86 USD
-2026-11-30 price META 628.96 USD
-2026-11-30 price MSFT 492.85 USD
-2026-11-30 price QDTE 25.42 USD
-2026-11-30 price QQQ 650.99 USD
-2026-11-30 price QQQM 268.05 USD
-2026-11-30 price SCHG 32.49 USD
-2026-11-30 price SMH 440.06 USD
-2026-11-30 price SPCX 133.59 USD
-2026-11-30 price SPY 728.32 USD
+; 2026-12-01: price fetch failed for all tickers.
+; Yahoo Finance query1/query2 endpoints returned persistent "Edge: Too Many Requests" (HTTP 429)
+; across ~45 minutes of retries with backoff; no other free no-key data source was reachable
+; from this environment's network policy (stooq.com's quote API has been retired/returns 404;
+; all other candidate hosts were blocked by the egress proxy).
+; AAPL: no public price data available (source rate-limited)
+; AMZN: no public price data available (source rate-limited)
+; CRCL: no public price data available (source rate-limited)
+; DIS: no public price data available (source rate-limited)
+; GDX: no public price data available (source rate-limited)
+; IBIT: no public price data available (source rate-limited)
+; META: no public price data available (source rate-limited)
+; MSFT: no public price data available (source rate-limited)
+; QDTE: no public price data available (source rate-limited)
+; QQQ: no public price data available (source rate-limited)
+; QQQM: no public price data available (source rate-limited)
+; SCHG: no public price data available (source rate-limited)
+; SMH: no public price data available (source rate-limited)
+; SPCX: no public price data available (source rate-limited)
+; SPY: no public price data available (source rate-limited)
