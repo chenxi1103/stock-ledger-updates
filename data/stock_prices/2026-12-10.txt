@@ -1,0 +1,19 @@
+; 2026-12-10: no prices available for any ticker.
+; Both allowed data sources failed for this run:
+; - query1/query2.finance.yahoo.com returned HTTP 429 (Too Many Requests) for every ticker tried.
+; - stooq.com reset the TLS connection on handshake (Connection reset by peer).
+; AAPL: no public price data available (source unreachable)
+; AMZN: no public price data available (source unreachable)
+; CRCL: no public price data available (source unreachable)
+; DIS: no public price data available (source unreachable)
+; GDX: no public price data available (source unreachable)
+; IBIT: no public price data available (source unreachable)
+; META: no public price data available (source unreachable)
+; MSFT: no public price data available (source unreachable)
+; QDTE: no public price data available (source unreachable)
+; QQQ: no public price data available (source unreachable)
+; QQQM: no public price data available (source unreachable)
+; SCHG: no public price data available (source unreachable)
+; SMH: no public price data available (source unreachable)
+; SPCX: no public price data available (private/pre-IPO)
+; SPY: no public price data available (source unreachable)

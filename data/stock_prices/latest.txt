@@ -1,15 +1,19 @@
-2026-12-09 price AAPL 354.05 USD
-2026-12-09 price AMZN 259.43 USD
-2026-12-09 price CRCL 46.42 USD
-2026-12-09 price DIS 133.07 USD
-2026-12-09 price GDX 81.49 USD
-2026-12-09 price IBIT 26.85 USD
-2026-12-09 price META 660.62 USD
-2026-12-09 price MSFT 476.88 USD
-2026-12-09 price QDTE 25.38 USD
-2026-12-09 price QQQ 649.73 USD
-2026-12-09 price QQQM 267.53 USD
-2026-12-09 price SCHG 32.41 USD
-2026-12-09 price SMH 422.91 USD
-2026-12-09 price SPCX 135.125 USD
-2026-12-09 price SPY 724.36 USD
+; 2026-12-10: no prices available for any ticker.
+; Both allowed data sources failed for this run:
+; - query1/query2.finance.yahoo.com returned HTTP 429 (Too Many Requests) for every ticker tried.
+; - stooq.com reset the TLS connection on handshake (Connection reset by peer).
+; AAPL: no public price data available (source unreachable)
+; AMZN: no public price data available (source unreachable)
+; CRCL: no public price data available (source unreachable)
+; DIS: no public price data available (source unreachable)
+; GDX: no public price data available (source unreachable)
+; IBIT: no public price data available (source unreachable)
+; META: no public price data available (source unreachable)
+; MSFT: no public price data available (source unreachable)
+; QDTE: no public price data available (source unreachable)
+; QQQ: no public price data available (source unreachable)
+; QQQM: no public price data available (source unreachable)
+; SCHG: no public price data available (source unreachable)
+; SMH: no public price data available (source unreachable)
+; SPCX: no public price data available (private/pre-IPO)
+; SPY: no public price data available (source unreachable)
