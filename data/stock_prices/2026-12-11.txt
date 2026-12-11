@@ -1,0 +1,15 @@
+2026-12-11 price AAPL 341.43 USD
+2026-12-11 price AMZN 249.89 USD
+2026-12-11 price CRCL 45.88 USD
+2026-12-11 price DIS 132.41 USD
+2026-12-11 price GDX 78.49 USD
+2026-12-11 price IBIT 26.755 USD
+2026-12-11 price META 649.34 USD
+2026-12-11 price MSFT 441.6 USD
+2026-12-11 price QDTE 24.72 USD
+2026-12-11 price QQQ 632.6 USD
+2026-12-11 price QQQM 260.51 USD
+2026-12-11 price SCHG 31.32 USD
+2026-12-11 price SMH 413.49 USD
+; SPCX: Yahoo Finance returns a price (139.22 USD) under a listing named "Space Exploration Technologies Corp." on NasdaqGS, but SpaceX is not actually publicly traded. This is likely a pre-IPO/secondary-market estimate, not a real exchange price. Flagged for review, not used below.
+2026-12-11 price SPY 703.5 USD
