@@ -1,0 +1,24 @@
+; Daily stock price snapshot for 2026-12-12
+; All ticker lookups failed: Yahoo Finance (query1/query2.finance.yahoo.com) returned
+; "Edge: Too Many Requests" for every request today, even after repeated retries with
+; delays (this appears to be a persistent anti-bot block on this environment's egress
+; IP, not a transient rate limit). stooq.com's lightweight quote endpoint (/q/l/) has
+; been retired (404), and its remaining endpoints require solving a JS proof-of-work
+; challenge that this job will not attempt to bypass. Other free quote APIs
+; (alphavantage.co, api.twelvedata.com, api.nasdaq.com, marketwatch.com, wsj.com) are
+; blocked by this environment's network policy (host not in allowed domains).
+; AAPL: no price data available (source blocked)
+; AMZN: no price data available (source blocked)
+; CRCL: no price data available (source blocked)
+; DIS: no price data available (source blocked)
+; GDX: no price data available (source blocked)
+; IBIT: no price data available (source blocked)
+; META: no price data available (source blocked)
+; MSFT: no price data available (source blocked)
+; QDTE: no price data available (source blocked)
+; QQQ: no price data available (source blocked)
+; QQQM: no price data available (source blocked)
+; SCHG: no price data available (source blocked)
+; SMH: no price data available (source blocked)
+; SPCX: no public price data available (private/pre-IPO)
+; SPY: no price data available (source blocked)
