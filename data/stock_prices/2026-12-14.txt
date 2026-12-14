@@ -1,0 +1,21 @@
+; Daily stock price snapshot for 2026-12-14
+; All tickers unavailable: Yahoo Finance query1/query2 chart API returned
+; persistent HTTP 429 "Edge: Too Many Requests" for ~25 minutes of retries
+; across both endpoints (likely shared-IP rate limiting). Stooq.com returned
+; a JS proof-of-work bot challenge instead of data. No price data could be
+; fetched today.
+; AAPL: no public price data available (rate-limited)
+; AMZN: no public price data available (rate-limited)
+; CRCL: no public price data available (rate-limited)
+; DIS: no public price data available (rate-limited)
+; GDX: no public price data available (rate-limited)
+; IBIT: no public price data available (rate-limited)
+; META: no public price data available (rate-limited)
+; MSFT: no public price data available (rate-limited)
+; QDTE: no public price data available (rate-limited)
+; QQQ: no public price data available (rate-limited)
+; QQQM: no public price data available (rate-limited)
+; SCHG: no public price data available (rate-limited)
+; SMH: no public price data available (rate-limited)
+; SPCX: no public price data available (private/pre-IPO)
+; SPY: no public price data available (rate-limited)
