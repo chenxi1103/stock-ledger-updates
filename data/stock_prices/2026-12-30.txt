@@ -1,0 +1,20 @@
+; Daily stock price snapshot for 2026-12-30
+; All tickers unavailable: Yahoo Finance query1/query2 endpoints returned
+; "Edge: Too Many Requests" on every attempt (retried over ~10 minutes with backoff).
+; Fallback source stooq.com now requires a JavaScript proof-of-work bot challenge
+; that cannot be completed via curl.
+; AAPL: no price data available (source rate-limited)
+; AMZN: no price data available (source rate-limited)
+; CRCL: no price data available (source rate-limited)
+; DIS: no price data available (source rate-limited)
+; GDX: no price data available (source rate-limited)
+; IBIT: no price data available (source rate-limited)
+; META: no price data available (source rate-limited)
+; MSFT: no price data available (source rate-limited)
+; QDTE: no price data available (source rate-limited)
+; QQQ: no price data available (source rate-limited)
+; QQQM: no price data available (source rate-limited)
+; SCHG: no price data available (source rate-limited)
+; SMH: no price data available (source rate-limited)
+; SPCX: no public price data available (private/pre-IPO)
+; SPY: no price data available (source rate-limited)
