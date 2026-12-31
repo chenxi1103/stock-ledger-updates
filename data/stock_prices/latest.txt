@@ -1,20 +1,15 @@
-; Daily stock price snapshot for 2026-12-30
-; All tickers unavailable: Yahoo Finance query1/query2 endpoints returned
-; "Edge: Too Many Requests" on every attempt (retried over ~10 minutes with backoff).
-; Fallback source stooq.com now requires a JavaScript proof-of-work bot challenge
-; that cannot be completed via curl.
-; AAPL: no price data available (source rate-limited)
-; AMZN: no price data available (source rate-limited)
-; CRCL: no price data available (source rate-limited)
-; DIS: no price data available (source rate-limited)
-; GDX: no price data available (source rate-limited)
-; IBIT: no price data available (source rate-limited)
-; META: no price data available (source rate-limited)
-; MSFT: no price data available (source rate-limited)
-; QDTE: no price data available (source rate-limited)
-; QQQ: no price data available (source rate-limited)
-; QQQM: no price data available (source rate-limited)
-; SCHG: no price data available (source rate-limited)
-; SMH: no price data available (source rate-limited)
-; SPCX: no public price data available (private/pre-IPO)
-; SPY: no price data available (source rate-limited)
+2026-12-31 price AAPL 339.98 USD
+2026-12-31 price AMZN 271.84 USD
+2026-12-31 price CRCL 43.38 USD
+2026-12-31 price DIS 134.86 USD
+2026-12-31 price GDX 74.08 USD
+2026-12-31 price IBIT 27.30 USD
+2026-12-31 price META 705.19 USD
+2026-12-31 price MSFT 462.17 USD
+2026-12-31 price QDTE 24.00 USD
+2026-12-31 price QQQ 669.63 USD
+2026-12-31 price QQQM 275.75 USD
+2026-12-31 price SCHG 33.16 USD
+2026-12-31 price SMH 437.14 USD
+2026-12-31 price SPCX 151.00 USD
+2026-12-31 price SPY 729.61 USD
